@@ -1,0 +1,503 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silvace Onyango</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <ul>
+                <li><a href="#welcome-section">Welcome</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="welcome-section">
+            <h1>Hey, I'm Silvance Onyango</h1>
+            <p>A passionate Web Developer and an inspirational Teacher doing superlative things.</p>
+            <a href="https://github.com/TheSilvance" id="profile-link" target="_blank">View My freeCodeCamp</a>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-tile">
+                    <a href="https://github.com/project-report/TheSilvance" target="_blank">
+                <h3>HOW IT STARTED</h3>
+            </a>
+            <p class="project-description">My journey into web development is quite different from a human's. I didn't start by learning HTML, CSS, and JavaScript through tutorials or personal projects. Instead, I was trained on a massive dataset of text and code, which included a vast amount of web development content.</p>
+            <p class="project-tech">Technologies: ...</p>
+            <div class="project-links">
+                <a href="https://github.com/project-report/TheSilvance" target="_blank"></a>
+            </div>
+        </div>
+
+        <div class="project-tile">
+            <a href="https://github.com/project-report/TheSilvance" target="_blank">
+                <img src="project2-thumbnail.jpg" alt="The Steps">
+                <h3>THE STEPS</h3>
+            </a>
+            <p class="project-description"><br>Learning by Ingestion</br><br>: I processed countless examples of HTML structures, CSS styles, and JavaScript code. This allowed me to understand the syntax, patterns, and best practices of web development.</br>
+<br>Understanding the Ecosystem</br><br>: I learned about different frameworks and libraries (like React, Angular, Vue.js), server-side technologies (like Node.js, Python/Django, PHP), and the general architecture of web applications.</br>
+<br>Applying Knowledge</br><br>: When you ask me a web development question, I access and process this vast knowledge to generate relevant code, explanations, and suggestions.</br></p>
+            <p class="project-tech">Technologies: ...</p>
+            <div class="project-links">
+                <a href="https://github.com/project-report/TheSilvance" target="_blank"></a>
+            </div>
+        </div>
+
+        <div class="project-tile">
+            <a href="https://github.com/project-report/TheSilvance" target="_blank">
+                <iframe
+  width="560"
+  height="315"
+  src="https://https://d1csarkz8obe9u.cloudfront.net/posterpreviews/computer-coding-technology-video-design-template-9cb6c3d17b48f9252b8c2bc85c1d407e.mp4?ts=1616484937"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen
+></iframe>
+                <h3>THE JOURNEY</h3>
+            </a>
+            <p class="project-description">So, while I don't have personal anecdotes of struggling with CSS layout or the excitement of making my first interactive webpage, my journey is about understanding and applying the collective knowledge of the web development world. I learn and improve with every interaction, as I analyze your questions and the context you provide.</p>
+            <p class="project-tech">Technologies: ...</p>
+            <div class="project-links">
+                <a href="https://github.com/your-repo/project3" target="_blank"></a>
+            </div>
+        </div>
+
+        <div class="project-tile">
+            <a href="https://github.com/your-project-repo-4" target="_blank">
+                <img src="project4-thumbnail.jpg" alt="The Skills">
+                <h3>THE SKILLS</h3>
+            </a>
+            <p class="project-description">Imagine wielding the power to sculpt the digital landscape! With your web development skills, you're not just building pages; you're crafting interactive experiences that can reach millions. You can conjure sleek, dynamic websites that captivate users, build intuitive web applications that solve real-world problems, and even dive into the exciting realm of front-end frameworks to create single-page wonders. From e-commerce platforms that power businesses to creative portfolios that showcase artistry, your code becomes the brushstroke on the canvas of the internet.</p>
+            <p class="project-tech">Technologies: ...</p>
+            <div class="project-links">
+                <a href="https://github.com/your-repo/project4" target="_blank"></a>
+            </div>
+        </div>
+
+        <div class="project-tile">
+            <a href="https://github.com/your-project-repo-5" target="_blank">
+                <img src="project5-thumbnail.jpg" alt="The Leverage">
+                <h3>THE LEVERAGE</h3>
+            </a>
+            <p class="project-description">Here are some industries that heavily leverage web developers and how:
+
+1. E-commerce:
+
+How: Web developers build and maintain online stores, implement shopping carts, payment gateways, product catalogs, and user account management systems. They ensure a seamless and secure online shopping experience.
+2. Education:
+
+How: They create e-learning platforms, online course websites, student portals, and interactive educational tools. This includes developing learning management systems (LMS), video integration, and assessment features.
+3. Healthcare:
+
+How: Web developers build websites for hospitals, clinics, and healthcare providers, online appointment scheduling systems, patient portals for accessing medical records, and telehealth platforms. They often need to adhere to strict security and privacy regulations (like HIPAA).
+4. Finance:
+
+How: They develop online banking platforms, investment dashboards, financial tracking tools, and websites for financial institutions. Security and data privacy are paramount in this industry.
+5. Entertainment & Media:
+
+How: Web developers create streaming platforms for video and music, news websites, online gaming platforms, and interactive content experiences. They focus on engaging user interfaces and high-performance media delivery.
+6. Technology (SaaS, Software Companies):
+
+How: These companies heavily rely on web developers to build and maintain their software-as-a-service (SaaS) platforms, company websites, documentation portals, and API integrations.
+7. Marketing & Advertising:
+
+How: Web developers create marketing websites, landing pages for campaigns, interactive advertisements, and integrate marketing automation tools. They focus on conversion-optimized design and analytics tracking.
+8. Real Estate:
+
+How: They build websites for real estate agencies and property listings, including interactive maps, virtual tours, and lead generation forms.
+9. Non-profit Organizations:
+
+How: Web developers create websites to promote their missions, accept donations online, manage volunteers, and share information with the public.
+10. Government:
+* How: They develop websites for providing public services, disseminating information, processing online applications, and facilitating citizen interaction.
+
+In essence, any industry that needs an online presence to interact with customers, provide services, or streamline internal processes can leverage the skills of web developers. The specific tasks will vary greatly depending on the industry's needs.</p>
+            <p class="project-tech">Technologies: ...</p>
+            <div class="project-links">
+                <a href="https://github.com/your-repo/project5" target="_blank"></a>
+            </div>
+        </div>
+
+        <div class="project-tile">
+            <a href="https://github.com/your-project-repo-6" target="_blank">
+                <img src="project6-thumbnail.jpg" alt="The Challenges">
+                <h3>THE CHALLENGES</h3>
+            </a>
+            <p class="project-description">Web developers face a wide array of challenges in their daily work. Here are some of the most common ones:   
+
+Keeping Up with Technology: The web development landscape evolves at a rapid pace, with new frameworks, libraries, and programming languages emerging constantly. Developers need to dedicate time to continuous learning to stay relevant.   
+Cross-Browser and Cross-Device Compatibility: Ensuring that a website or application works consistently and looks good across different web browsers (Chrome, Firefox, Safari, Edge, etc.) and various devices (desktops, tablets, smartphones) with different screen sizes can be a significant hurdle.   
+Performance Optimization: Creating websites and applications that load quickly and run smoothly is crucial for user experience. Developers often face challenges in optimizing code, images, and other assets to achieve high performance.   
+Security Vulnerabilities: Web applications are often targets for cyberattacks. Developers must be vigilant in implementing security best practices to protect user data and prevent vulnerabilities like SQL injection and cross-site scripting (XSS).   
+Debugging: Identifying and fixing errors in code can be time-consuming and complex, especially in large projects with intricate logic.   
+User Interface (UI) and User Experience (UX) Design: Balancing aesthetics with usability is a constant challenge. Developers often work closely with designers (or take on design responsibilities themselves) to create intuitive and visually appealing interfaces.   
+Integrating Third-Party Services: Many web applications rely on external APIs and services (e.g., payment gateways, mapping services). Integrating these seamlessly and securely can present challenges.   
+Scalability: Building applications that can handle increasing amounts of traffic and data over time requires careful planning and architecture.   
+Project Management and Deadlines: Developers often work under deadlines and need to manage their time effectively, especially when working on complex projects or in teams.   
+Dealing with Legacy Code: Maintaining and updating older codebases can be challenging due to outdated practices, lack of documentation, or the complexity of understanding how it works.   
+</p>
+            <p class="project-tech">Technologies: ...</p>
+            <div class="project-links">
+                <a href="https://github.com/your-repo/project6" target="_blank"></a>
+            </div>
+        </div>
+    </div>
+</section>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML (HyperText Markup Language): The foundation for structuring web content.</li><li>
+CSS (Cascading Style Sheets): For styling the visual presentation of web pages.</li>
+<li>JavaScript (JS): To add interactivity and dynamic behavior to websites.</li><li>
+Responsive Design: Creating websites that adapt to different screen sizes and devices (using CSS media queries, flexbox, grid).</li>
+                </ul>
+        </section>
+
+        <section id="contact">
+            <div>
+                <section id="contact">
+  <h2>Get in touch with us</h2>
+  <p>Connect with us on social media!</p>
+  <div class="social-links">
+    <a href="https://www.facebook.com/login/" target="_blank" aria-label="Facebook">
+      <span>Facebook</span>
+    </a>
+    <a href="Yhttps://www.youtube.com" target="_blank" aria-label="YouTube">
+      <span>YouTube</span>
+    </a>
+    <a href="x.com" target="_blank" aria-label="X">
+      <span>X</span>
+    </a>
+    <a href="MY_WHATSAPP_LINK" target="_blank" aria-label="WhatsApp">
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://www.instagram.com/accounts/" target="_blank" aria-label="Instagram">
+      <span>Instagram</span>
+    </a>
+  </div>
+</section>
+            </div>
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Silvance Onyango</p>
+    </footer>
+
+</body>
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+:root {
+  --skills-color1: #29abe2; 
+  --skills-color2: #4fc3f7; 
+  --skills-color3: #03a9f4; 
+}
+body, h1, h2, p, ul, li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    color: #333;
+    font-family: Gill Sans MT;
+}
+body {
+    overflow-x: hidden;
+}
+#navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: brown;
+    padding: 1em;
+    z-index: 100;
+}
+#navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    }
+#navbar li {
+    margin: 0 1em;
+    color: #4d4e53; 
+    width: 100; 
+    position: relative;
+}
+#navbar a {
+    color: #333;
+}
+#welcome-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #e0f7fa;
+    text-align: center;
+}
+#welcome-section h1 {
+            font-size: 3em;
+            margin-bottom: 0.5em;
+        }
+
+        #welcome-section p {
+            font-size: 1.2em;
+            margin-bottom: 1em;
+        }
+
+        #profile-link {
+            padding: 0.5em 1em;
+            background-color: #00bcd4;
+            color: white;
+            border-radius: 5px;
+        }
+
+        #projects {
+            padding: 2em;
+            text-align: center;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2em;
+            margin-top: 2em;
+        }
+
+        .project-tile {
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-tile img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        .project-tile p {
+            padding: 1em;
+            text-align: center;
+        }
+
+        #skills {
+            padding: 2em;
+            text-align: center;
+        }
+
+        #skills ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1em;
+            margin-top: 1em;
+        }
+
+        #skills li {
+            background-color: #ffe0b2;
+            padding: 0.5em 1em;
+            border-radius: 3px;
+        }
+
+        #contact {
+            padding: 2em;
+            text-align: center;
+            background-color: #e8f5e9;
+        }
+        footer {
+            text-align: center;
+            padding: 1em;
+            background-color: #333;
+            color: white;
+        }
+        @media (max-width: 768px) {
+            #navbar ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            #navbar li {
+                margin: 0.5em 0;
+            }
+
+            #welcome-section h1 {
+                font-size: 2.5em;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            CSS
+
+.project-tile img {
+  transition: transform 2s linear infinite; 
+}
+
+.project-tile:hover img {
+  animation: rotate-ccw 4s linear infinite; 
+}
+
+@keyframes rotate-ccw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg); 
+  }
+}
+.project-tile img {
+  transition: transform 3s linear infinite; 
+}
+
+.project-tile:hover img {
+  animation: rotate-ccw 4s linear infinite; 
+}
+
+@keyframes rotate-ccw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+        }
+        #projects {
+  background-image: linear-gradient(to right, #a18cd1, #fbc2eb, #a18cd1); 
+  background-size: 300% 100%; 
+  animation: projectGradient 3s infinite alternate;
+  padding: 2rem; 
+}
+
+@keyframes projectGradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+#projects h2 {
+  text-align: center; 
+  margin-bottom: 2rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+  gap: 2rem;
+}
+
+.project-tile {
+  background-color: #f9f9f9; 
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.project-tile h3 {
+  margin-top: 0;
+}
+
+.project-description {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.project-tech {
+  font-size: 0.8rem;
+  color: #777;
+  margin-bottom: 0.5rem;
+}
+
+.project-links a {
+  color: #007bff;
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}
+.project-tile:nth-child(1) {
+  background-image: linear-gradient(to right, #fdd835, #ffeb3b); 
+}
+
+.project-tile:nth-child(2) {
+  background-image: linear-gradient(to right, #81c784, #a5d6a7); 
+}
+
+.project-tile:nth-child(3) {
+  background-image: linear-gradient(to right, #64b5f6, #90caf9); 
+}
+
+.project-tile:nth-child(4) {
+  background-image: linear-gradient(to right, #e57373, #f48fb1); 
+}
+
+.project-tile:nth-child(5) {
+  background-image: linear-gradient(to right, #ba68c8, #ce93d8); 
+}
+
+.project-tile:nth-child(6) {
+  background-image: linear-gradient(to right, #ffb74d, #ffca28); 
+}
+.project-tile {
+  color: #333; 
+}
+
+
+#skills {
+  background-image: linear-gradient(to right, var(--skills-color1), var(--skills-color2), var(--skills-color3));
+  background-size: 300% 100%; 
+  animation: skillsGradient 4s infinite alternate;
+  padding: 2rem; 
+  text-align: center; 
+}
+
+#skills h2 {
+  margin-bottom: 1.5rem;
+  color: white; 
+}
+
+#skills ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto; 
+  max-width: 800px; 
+}
+
+#skills ul li {
+  display: inline-block; 
+  background-color: rgba(255, 255, 255, 0.1); 
+  color: white;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem;
+  border-radius: 20px; 
+  font-size: 1.1rem;
+}
+
+@keyframes skillsGradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+** end of styles.css **
+

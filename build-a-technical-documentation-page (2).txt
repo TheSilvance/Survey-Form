@@ -1,0 +1,464 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" width="device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <nav id="navbar">
+<header>AGRICULTURE BETWEEN KENYA AND NETHERLANDS</header>
+<ul>
+  <li><a class="nav-link" href="#introduction">Introduction</a></li>
+  <li><a class="nav-link" href="#the_netherlands">The Netherlands</a></li>
+  <li><a class="nav-link" href="#kenya">Kenya</a></li>
+  <li><a class="nav-link" href="#policy_review">Policy Review</a></li>
+  <li><a class="nav-link" href="#policy_in_kenya">Policy In Kenya</a></li>
+  <li><a class="nav-link" href="#policy_in_the_netherlands">Policy In The Netherlands</a></li>
+  <li><a class="nav-link" href="#policy_in_europe">Policy In Europe</a></li>
+  <li><a class="nav-link" href="#trends_in_circular_agriculture">Trends In Circular Agriculture</a></li>
+  <li><a class="nav-link" href="#fighting_malnourishment">Fighting malnourishment</a></li>
+  <li><a class="nav-link" href="#climate_change">Climate change</a></li>
+</ul>
+    </nav>
+    <main id="main-doc">
+      <section class="main-section" id="introduction">
+        <header>Introduction</header>
+        <article>
+        <p>
+          Agriculture is all an integral part of the Kenyan
+way of life. While Kenya exports a lot of 
+agricultural produce, many families have small 
+pieces of land upcountry for personal use. 
+Kenya has space and a good climate to grow 
+horti and flori cultural produce. To mitigate 
+climate change; increase food quality and 
+security in Kenya, the uptake of adoption of 
+sustainable, green, climate-smart, regenerative, 
+circular, organic, and inclusive practices both 
+on a larger scale commercial farming and on 
+private level would contribute greatly. 
+It is clearly high on the agenda of Kenya to 
+become more sustainable. This is shown by the 
+solid legislations as well as the good practices. 
+Essential aspects to improve and create a 
+sustainable, circular, regenerative agriculture are 
+soil quality, produce nutrition, natural fertilizers, 
+farm to market improvements and innovative 
+growing techniques that are in harmony with 
+nature. 
+        </p>
+        <ul>
+          <li>
+            <div>Terminology:</div>
+In this document, we use the term 
+circular agriculture, but many words 
+describe the same or overlapping 
+concept, like climate-smart agriculture, 
+resilient agriculture, regenerative 
+or conservation agriculture. These 
+terms all refer to food systems that 
+are in harmony with nature, focus on 
+maintaining and improving soil health 
+and biodiversity, facilitate carbon 
+capture by natural processes, and are 
+fair and just.
+          </li>
+          <li>
+            <div>Opinion:</div> Food system urgently needs 
+transformation
+TORONTO, Canada, Nov 2 2021 (IPS)
+– Unless food systems transformation 
+is put at the center of climate action, 
+commitments governments have 
+already made, and could make at 
+COP26, will be jeopardized. Today’s 
+industrialized food system — which 
+includes the growing, harvesting, 
+processing, packaging, transporting, 
+marketing, consumption, and disposal 
+of food and food-related items — 
+makes us ill, doesn’t meet the needs of 
+the global population, and has adverse 
+effects on climate change
+          </li>
+        </ul>
+         </article>
+      </section>
+      <section class="main-section" id="the_netherlands">
+        <header>The Netherlands</header>
+        <article>
+          <p>
+            <ul>
+           <li>The Netherlands places a strong emphasis 
+on agriculture and food, and it is the world’s 
+second-largest exporter of agricultural 
+commodities. The governments shift from 
+aid to trade has necessitated the change in 
+approach and relations with partner countries. 
+The Netherlands Embassy in Kenya’s Food 
+Security portfolio (from producer to consumer), 
+is distinguished by a value chain focus 
+and a market-led approach. The initiatives 
+aggressively integrate Dutch knowledge 
+providers and experience, as well as technology 
+transfer, therefore contributing to the availability 
+of safe, nutritious, and affordable foods for both 
+domestic and Dutch markets.</li>
+<li>Agriculture and horticulture in the Netherlands 
+rely greatly on research and innovation. Dutch 
+agri-food companies and research institutions 
+are pioneering in several areas; including 
+sustainability, climate-smart agriculture, 
+irrigation, and nutrition.</li>
+          </p>
+        </article>
+        
+      </section>
+      <div>
+      <section class="main-section" id="kenya">
+        <header>Kenya</header>
+        <article>
+          <p>
+           <ul><li> Agriculture is key to Kenya’s economy, contributing 26 percent of 
+the Gross Domestic Product (GDP) and another 27 percent of GDP indirectly through linkages with 
+other sectors.</li><li> The sector employs more than 40 percent of the total population and more than 70 
+percent of Kenya’s rural people.</li><li> 
+Agriculture in Kenya is large and complex, with a multitude of public, parastatal, non-governmental, 
+and private sectors. The sector accounts for 65 percent of the export earnings, and provides the 
+livelihood (employment, income and food security needs) for more than 80 percent of the Kenyan 
+population.</li><li> 
+Food Nutrition Security (FNS) is one of the top priority areas for Kenya, as highlighted in the big 
+four agenda. Agriculture is the second-largest contributor to the country’s GDP after the service 
+industry.</li><li> The demand for food is on the rise, evidenced by the increased population, with the 
+country having 47 million people (2019 Census); this is a growth of 23% from the last census 
+conducted in 2009</li></ul>
+          </p>
+        </article>
+      </section>
+      </div>
+      <section class="main-section" id="policy_review">
+        <header>Policy Review</header>
+        <article>
+          <p>
+            <ul>
+              <li>Even though circular regenerative agriculture is not yet dominant in our food systems, it is clear 
+that on a policy level, the ambitions go in that direction. Kenya, the Netherlands, and the EU, among 
+others, recognize that the side effects of conventional agriculture are unsustainable. Climate 
+change, food insecurity, the loss of biodiversity, and the depletion of soil call for innovations. </li>
+              <li>The overview of Kenyan, Dutch, and EU policy documents shows that respective governments 
+are gradually embracing circular agriculture as the way to go. The new policies also underline 
+collaboration as climate change can’t be fixed per country; it requires a globally aligned approach. 
+Let’s look at the overlap, similarity, ideas, and plans in place.</li>
+            </ul>
+            <code>Copy</code>
+          </p>
+        </article>
+      </section>
+      <section class="main-section" id="policy_in_kenya">
+        <header>Policy In Kenya</header>
+        <article>
+          <p>
+            Circular agriculture may not yet be mainstream in Kenya (yet), but relevant acts, laws, and 
+regulations support this new concept. A chronological overview shows that the goals of the Kenyan 
+government are firmly in line with the realization of more sustainable food systems
+            <ul>
+              <li>
+                <div>2010-2014</div>Agricultural Sector Development Strategy 2010-2020 is the overall national policy document 
+for the ministries and stakeholders in the agriculture sector with the overarching goal of 
+achieving a progressive reduction in unemployment and poverty, and an increase in food 
+security.</li>
+              <li>National Food and Nutrition Security Policy 2011 directs the promotion of sustainable food 
+production systems with particular attention to increasing soil fertility, agro-biodiversity, 
+organic methods and proper range and livestock management practices.</li>
+              <li>The Agriculture, Fisheries and Food Authority Act, 2013 provides for the consolidation of the 
+laws on the regulation and promotion of agriculture. It also provides for the establishment of 
+the Agriculture, Fisheries and Food Authority, to make provision for the respective roles of the 
+national and county governments in agriculture excluding livestock and related matters.</li>
+              <li><div>2015</div>The Environmental Management and Co-ordination (Amendment) Act, 2015 is the 
+overarching legislation on Environment in Kenya. It recommends crop production to be done 
+depending on recommended agricultural practices and appropriate technologies. It further 
+provides that agricultural waste/effluent treatment be designed to avoid pollution of lakes 
+and other water bodies. </li>
+              <li>National Spatial Plan 2015-2045 promotes shift from traditional farming and livestock 
+keeping methods to modern practices. The Plan also promotes intensifying land use and 
+expanding the acreage of land under irrigation.</li>
+              <li><div>2016</div>Forest Conservation and Management Act, 2016 provides for the development and 
+sustainable management, including conservation and rational utilization of all forest 
+resources for the socioeconomic development of the country. The Act stipulates that all 
+farms must attain at least 10% tree cover.</li>
+              <li>The Water Act, 2016 covers water services and water resource management. It promotes 
+increased land under irrigation for increased agriculture production.</li>
+              <li><div></div>Kenya Climate Smart Agriculture Strategy 2017-2026 guides transformation of Kenya’s 
+agricultural system through an integrated approach to agriculture, climate change, 
+development, environment, and food security.</li>
+              <li><div>2017</div>Kenya Climate Smart Agriculture Strategy 2017-2026 guides transformation of Kenya’s 
+agricultural system through an integrated approach to agriculture, climate change, 
+development, environment, and food security.</li>
+              <li><div>2018</div>National Climate Change Action Plan (NCCAP) 2018-2022 is the second 5-year nationwide 
+sectoral plan to guide Kenya’s climate change actions, including the reduction of greenhouse 
+gas emissions. </li>
+              <li><div>2020</div>Nationally Determined Contributions (NDCs) was update in December 2020 to reflect Kenya’s 
+ambitious contribution to climate change action as per the Paris Agreement. It sets out to 
+abate greenhouse gas emissions by 32% below business as usual scenario by 2030.
+National Livestock Policy 2020 aims at achieving sustainable development of the livestock 
+industry through, inter alia, promotion of good animal nutrition where it directs diversification 
+of feed base, including utilization of crops residues, rangeland management with fodder and 
+forage conservation, research in better-performing forage, and integration of commercial feed 
+millers</li>
+            </ul>
+          </p>
+        </article>
+      </section>
+      <section class="main-section" id="policy_in_the_netherlands">
+        <header>Policy In The Netherlands</header>
+        <article>
+          <p>
+            <ul>
+              <li>The Dutch ministry of agriculture has 
+emphasized that the degradation of soils, 
+landscapes, water, and biodiversity resources, 
+as well as increasing urbanization, has 
+deepened the gap between farmers and urban 
+citizens. To curb this environmental and social 
+threat, the government has engaged in a 
+transition program towards circular agriculture 
+between 2015 and 2030.</li>
+            </ul>
+          </p>
+        </article>
+      </section>
+      <section class="main-section" id="policy_in_europe">
+        <header>Policy In Europe</header>
+        <article>
+          <p>
+            <ul>
+              <li>
+Following the adoption of the Farm to Fork strategy in 2020 by the EU Commission. On the 3rd 
+quarter of 2021, the EU parliament debated and welcomed the Farm 2 Fork implementation 
+strategy to which The Netherlands is at the pole position. Their main challenges will be focused on 
+raising awareness and informing; facilitating the transitions locally and systemizing sustainable 
+agricultural practices.
+              </li>
+            </ul>
+            <code>Verify</code>
+          </p>
+        </article>
+        </section>
+      <section class="main-section" id="trends_in_circular_agriculture">
+        <header>Trends In Circular Agriculture</header>
+        <p>
+          <ul>
+            <li>Circular agriculture, also called climate-smart 
+agriculture, resilient agriculture, regenerative or 
+conservation agriculture, refers to a food system 
+that is in harmony with nature and meets social 
+needs at the same time.</li>
+<li>The concept of circular agriculture contrasts 
+with conventional or linear agriculture, which 
+has been the dominant food system for the last 
+decades. After World War II, the global transition 
+from traditional smallholder agriculture to a 
+large scale food production system greatly 
+improved food security in large parts of the 
+world, but in the first decades of the 21st 
+century, it has become clear that this system 
+cannot be sustained much longer.</li>
+            <code>share</code>
+          </ul>
+        </p>
+      </section>
+      <section class="main-section" id="fighting_malnourishment">
+        <header>Fighting malnourishment</header>
+        <article>
+          <p>
+            <ul>
+              <li>Even though a substantial part of the Kenyan 
+population still suffers from malnourishment, 
+a sizable part of agricultural production is lost 
+somewhere in the value chain (mainly between 
+farm and market). 
+A higher yield per hectare (e.g. by introducing 
+new varieties, the use of fertilizers, or better 
+management) is the traditional way to increase 
+food supply. 
+However, reducing losses is an approach that is 
+trending in Kenya. In addition to the fresh crop 
+market, we see more and more solutions to 
+utilise all crops even when they don’t reach the 
+fresh markets. 
+‘Left-over’ produce can be stored in a way to 
+extend the lifespan, processed into dried food, 
+animal feed, soil fertilizer, or lastly, biomass fuel. </li>
+<code>Print</code>
+            </ul>
+          </p>
+        </article>
+      </section>
+      <section class="main-section" id="climate_change">
+        <header>Climate change</header>
+        <article>
+          <p>
+            <ul>
+              <li>
+Drought caused by global warming poses a 
+serious threat to Kenyan agriculture. The rainy 
+seasons have become more unpredictable, 
+and farmers fear their crops will be lost due 
+to a lack of water. Responsible companies act 
+by reducing their greenhouse gas emissions, 
+thus mitigating the risk of irreversible climate 
+change. They use organic fertilizers as an 
+alternative to synthetic ones or reserve a plot for 
+reforestation.
+              </li>
+            </ul>
+          </p>
+        </article>
+        <code>Export</code>
+      </section>
+    </main>
+  </body>
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+html,
+body {
+  min-width: 290px;
+  color: #2e2e53;
+  background-color: #28a745;
+  font-family: 'Aptos', Calibri, Century;
+  line-height: 1.5;
+}
+
+#navbar {
+  position: fixed;
+  min-width: 290px;
+  top: 0px;
+  left: 0px;
+  width: 300px;
+  height: 100%;
+  border-right: solid;
+  border-color: #007bff;
+}
+
+header {
+  color: black;
+  margin: 10px;
+  text-align: center;
+  font-size: 1.8em;
+  font-weight: 900;
+}
+
+#main-doc header {
+  text-align: left;
+  margin: 0px;
+}
+
+#navbar ul {
+  height: 88%;
+  padding: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+#navbar li {
+  color: #4d4e53;
+  border-top: 1px solid;
+  list-style: circle;
+  position: relative;
+  width: 100%;
+}
+
+#navbar a {
+  display: grid;
+  padding: 10px 30px;
+  color: #4d4e21;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#main-doc {
+  position: absolute;
+  margin-left: 310px;
+  padding: 20px;
+  margin-bottom: 110px;
+}
+
+section article {
+  color: #2d2d45;
+  margin: 15px;
+  font-size: 0.96em;
+}
+
+section li {
+  margin: 15px 0px 0px 20px;
+}
+
+code {
+  display: block;
+  text-align: left;
+  white-space: pre-line;
+  position: relative;
+  word-break: normal;
+  word-wrap: normal;
+  line-height: 2;
+  background-color: #bebe30;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 5px;
+}
+footer {
+  background-color: #f8f8f8;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #eee;
+}
+@media only screen and (max-width: 815px) { 
+  #navbar ul {
+    border: 1px solid;
+    height: 204px;
+  }
+
+  #navbar {
+    background-color: white;
+    position: absolute;
+    top: 0;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    max-height: 275px;
+    border: none;
+    z-index: 1;
+    border-bottom: 2px solid;
+  }
+
+  #main-doc {
+    position: relative;
+    margin-left: 0px;
+    margin-top: 272px;
+  }
+}
+@media only screen and (max-width: 400px) {
+  #main-doc {
+    margin-left: -10px;
+  }
+
+  code {
+    margin-left: -20px;
+    width: 100%;
+    padding: 15px;
+    padding-left: 10px;
+    padding-right: 45px;
+    min-width: 222px;
+  }
+}
+
+
+** end of styles.css **
+

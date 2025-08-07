@@ -1,0 +1,72 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+  <body>
+    <main id="main">
+    <h1 id="title">SARAH SERPHINE ALUOCH</h1>
+    <p>The Woman of My Dreams and Fantasies</p>
+    <figure id="img-div"><img id="image" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHeAZpgDG0mwv4-jYEvglX09s-DhaO6pWb26zqKUJvD0UYTE8vTW5culzf6Y7hW9dJf42dfu-Q5YxiUgAdHiULxg" alt="A beautiful Sarah seated on a couch holding a pillow"><figcaption id="img-caption">God's best choice for Silvance</figcaption>
+    </figure>
+<div>
+  </div>
+    <section id="tribute-info">
+<h2>Here is a piece of the Queen's life.
+You can follow her on Facebook by clicking right below;
+<div>
+  </div>
+<a id="tribute-link" href="https://web.facebook.com/profile.php?id=100094160043613" target="_blank">Sarah Finnah</a></h2>
+<ul> 
+  <li>She is the best girlfriend in the world</li>
+  <li>She has the prettiest eyebrows</li>
+  <li>She is extremely intelligent</li>
+  <li>She has a good honest heart</li>
+</ul>
+<div>
+  </div>
+    </section>
+    </main>
+    </body>
+  </html>
+
+** end of index.html **
+
+** start of styles.css **
+
+#image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.parent-element {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+  padding: 17px;
+  border: 1px solid rgb(75, 0, 130); 
+}
+
+body {
+  font-family: century, sans-serif;
+  background-image: linear-gradient(to right, rgb(128, 0, 128), rgb(147, 112, 219), rgb(75, 0, 130));
+  background-size: 200% 100%;
+  animation: gradientAnimation 5s infinite alternate;
+  background-color: #b6b6b6; 
+  font-size: 1.61rem;
+  text-align: center;
+  padding: 10px;
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+** end of styles.css **
+

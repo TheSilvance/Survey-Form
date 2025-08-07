@@ -1,0 +1,192 @@
+** start of index.html **
+
+<DOCTYPE html>
+  <html en>
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="styles.css"> 
+    </head>
+    <body>
+      <div id="container">
+
+
+<header id="header">
+  <div id="logo">
+    <img id="header-img" src="https://cdn.prod.website-files.com/673d24ee24f6e09b7529945d/6744eb244bb10770e77a66a0_who-we-are-tomahawk.webp" alt="Man holding meat and knife">
+  </div>
+  <nav id="nav-bar">
+    <ul>
+      <li><a class="nav-link" href="#features">Features</a></li>
+      <li><a class="nav-link" href="#pricing">Pricing</a></li>
+      <li><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="features">
+  <h2>Check out our amazing features!</h2>
+  </section>
+
+<section id="pricing">
+  <h2>Our affordable pricing plans</h2>
+  <div>
+    <p>We believe in providing exceptional value that fits your needs! Explore our straightforward and affordable pricing plans below. We've designed them with you in mind, offering clear options so you can easily find the perfect fit without any hidden surprises. Discover how you can get started with our amazing offerings today</p>
+  </div>
+  </section>
+
+<section id="contact">
+  <h2>Get in touch with us</h2>
+  <p>Connect with us on social media!</p>
+  <div class="social-links">
+    <a href="FACEBOOK_THE_BUTCHER" target="_blank" aria-label="Facebook">
+      <span>Facebook</span>
+    </a>
+    <a href="YOUTUBE_LINK_THE_BUTCHER" target="_blank" aria-label="YouTube">
+      <span>YouTube</span>
+    </a>
+    <a href="X_THE_BUTCHER" target="_blank" aria-label="X">
+      <span>X</span>
+    </a>
+    <a href="WHATSAPP_LINK_THE_BUTCHER" target="_blank" aria-label="WhatsApp">
+      <span>WhatsApp</span>
+    </a>
+    <a href="INSTAGRAM_LINK_THE_BUTCHER" target="_blank" aria-label="Instagram">
+      <span>Instagram</span>
+    </a>
+  </div>
+  <div class="social-links">
+  <a href="YOUR_FACEBOOK_LINK_HERE" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+  <a href="YOUR_YOUTUBE_LINK_HERE" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+  <a href="YOUR_X_LINK_HERE" target="_blank" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+  <a href="YOUR_WHATSAPP_LINK_HERE" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <a href="YOUR_INSTAGRAM_LINK_HERE" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+</div>
+  </section>
+            </ul>
+          </nav>
+      </header>
+      </div>
+      <div class="container"></div>
+      <section id="hero">
+<h1>THE BUTCHER BOX</h1>
+<div id="ads">
+<iframe id="video" width="652" height="367" src="https://www.youtube.com/embed/3hUdKQdZeuI" title="ButcherBox - Back to Nature" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<form id="form" action="https://www.freecodecamp.com/email-submit">
+  <input name="email" id="email" type="email" placeholder="Enter your email address">
+  <input id="submit" type="submit" value="Make an Order" class="button">
+</form>
+      </section>
+    </body>
+  </html>
+
+** end of index.html **
+
+** start of styles.css **
+
+
+:root {
+  --premium-bg-color1: #1c1c1c; 
+  --premium-bg-color2: #333333; 
+  --premium-accent-color: #b8860b; 
+}
+::before,
+::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+nav { 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100; 
+}
+body {
+  display: flex; /* You had this, but it might not be what you intend for the overall body */
+  justify-content: space-between; /* Related to display: flex */
+  align-items: center; /* Related to display: flex */
+  background-color: #f8f8f8; /* Solid background, will be covered by gradient */
+  font-family: century, sans-serif; /* Using the 'century' font as it appeared later */
+  background-image: linear-gradient(to bottom right, var(--premium-bg-color1), var(--premium-bg-color2), var(--premium-accent-color));
+  background-size: 300% 300%;
+  background-repeat: no-repeat;
+  color: white;
+  font-size: 1.61rem;
+  padding: 10px;
+  margin: 0;
+  text-align: center; /* Added this back in */
+  animation: gradientTransition 5s infinite alternate;
+}
+
+@keyframes gradientTransition {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}
+#header #logo #header-img {
+  max-height: 30vh; 
+  height: auto;      
+  max-width: 80vw;  
+  width: auto;       
+}
+.nav-links {
+  display: flex; 
+  list-style: none; 
+  margin: 0;
+  padding: 0;
+}
+#nav-bar ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+  display: flex; 
+  justify-content: center; 
+}
+
+#nav-bar ul li {
+  margin: 0 1.5rem; 
+}
+
+#nav-bar ul li a {
+  text-decoration: none;
+  color: linen; 
+  font-size: 1.6rem; 
+}
+#nav-bar ul li a:hover {
+  color: #9C27B0; 
+}
+.nav-links li {
+  margin-left: 2rem; 
+}
+
+.nav-links li:first-child {
+  margin-left: 0; 
+}
+
+.nav-links a {
+  text-decoration: none; 
+  color: #9C27B0;}
+  
+@media only screen and (max-width: 550px) {
+  .hero {
+    font-size: 6rem;
+  }
+}
+.container {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+}
+.header-img {max-width: 100%; height: auto; object-fit: cover;
+}
+
+
+** end of styles.css **
+
